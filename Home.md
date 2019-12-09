@@ -57,4 +57,4 @@ Este comando baixa o estado atual do projeto.Para continuar da onde outra pessoa
 
 ![](https://d33wubrfki0l68.cloudfront.net/750888079c2e5b7e9ddcba67fe86ee45a285a2cc/69cdd/img/blog/rstudio-e-github/passo_5_pull.gif)
 
-OBSERVAÇÃO: **NUNCA** comece a alterar o código sem antes puxar(gitpull) a versão mais atual no código. Caso você altere sem puxar a versão atual poderá haver conflito nos arquivos.
+OBSERVAÇÃO: **NUNCA** comece a alterar o código sem antes puxar(gitpull) a versão mais atual do código. Caso você altere sem puxar a versão atual poderá haver conflito nos arquivos.
