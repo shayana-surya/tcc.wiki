@@ -35,6 +35,12 @@ obs: Preste atenção aonde o projeto será salvo localmente.
 # Baixando código atualizado e comitando novas atualizações 
 
 ![](https://d33wubrfki0l68.cloudfront.net/621bb60b7482ca33016b8b4e5be8ffecdcfb55cc/7fe95/img/blog/rstudio-e-github/fluxo_github_rstudio.png)
+## Comando Pull
+Este comando baixa o estado atual do projeto.Para continuar da onde outra pessoa que atualizou o código parou devemos dar um PULL, ou seja, puxar para a máquina o código mais atual que está no Github.
+
+![](https://d33wubrfki0l68.cloudfront.net/750888079c2e5b7e9ddcba67fe86ee45a285a2cc/69cdd/img/blog/rstudio-e-github/passo_5_pull.gif)
+
+OBSERVAÇÃO: **NUNCA** comece a alterar o código sem antes puxar(gitpull) a versão mais atual do código. Caso você altere sem puxar a versão atual poderá haver conflito nos arquivos.
 
 ## Comando Commit
 Dar ‘commit’ é o que se faz quando você resolve aceitar as mudanças que você fez no seu código/projeto.
@@ -52,9 +58,4 @@ Depois de confirmar as alterações (e acreditar que elas estão prontas para se
 
 ![](https://d33wubrfki0l68.cloudfront.net/0d158bd25ca29a066cc9bef3967dc6243080f8c0/94113/img/blog/rstudio-e-github/passo_4_push.gif)
 
-## Comando Pull
-Este comando baixa o estado atual do projeto.Para continuar da onde outra pessoa que atualizou o código parou devemos dar um PULL, ou seja, puxar para a máquina o código mais atual que está no Github.
 
-![](https://d33wubrfki0l68.cloudfront.net/750888079c2e5b7e9ddcba67fe86ee45a285a2cc/69cdd/img/blog/rstudio-e-github/passo_5_pull.gif)
-
-OBSERVAÇÃO: **NUNCA** comece a alterar o código sem antes puxar(gitpull) a versão mais atual do código. Caso você altere sem puxar a versão atual poderá haver conflito nos arquivos.
